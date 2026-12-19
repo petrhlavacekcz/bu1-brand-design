@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [2026-12-19]
+
+### Changed
+- Přesun dalšího vývoje do Design 20. Původní manuál i podklady jsou historické.
+- Vstup do dokumentace a pokyny pro AI označují archiv.
+
 ## [2026-09-09]
 
 ### Added

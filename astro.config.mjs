@@ -19,7 +19,7 @@ export default defineConfig({
 				starlightPageActions({
 					baseUrl: 'https://petrhlavacekcz.github.io/bu1-brand-design',
 					prompt:
-						'Použij tuto stránku BU1SPORT jako canonical zdroj pravdy. Přečti {url} a odpovídej jen podle pravidel a faktů, které jsou na ní uvedené.',
+						'Stránka {url} je archiv BU1. Použij ji pouze k popisu historie. Aktuální pravidla spravuje BU1 v Design 20.',
 					share: false,
 					actions: {
 						chatgpt: true,
@@ -32,13 +32,13 @@ export default defineConfig({
 			],
 			logo: {
 				src: './src/assets/bu1sport-logo.svg',
-				replacesTitle: true,
+				replacesTitle: false,
 				alt: 'BU1SPORT',
 			},
 			customCss: ['./src/styles/starlight.css'],
-			title: 'BU1 Brand & Content System',
+			title: 'Archiv BU1 · Neplatná pravidla',
 			disable404Route: true,
-			description: 'Single source of truth for brand, design, AI, communication and e-commerce rules.',
+			description: 'Historický manuál BU1. Pro nové výstupy platí Design 20.',
 			sidebar: [
 				{
 					label: 'Brand',
